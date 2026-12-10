@@ -4,7 +4,7 @@ A small browser script that **sounds an alarm when a disabled button on a web pa
 
 ## Why?
 
-The *Kimi From Here* event site said registration would open "in the coming days" but gave no date or time. Admission was free with registration, so spots were likely to go fast. I didn't want to keep refreshing the page all day, so I wrote this script to watch it for me and make noise when the greyed-out "Registration opening soon" button became active.
+An event site said registration would open "in the coming days" but gave no date or time. Admission was free with registration, so spots were likely to go fast. I didn't want to keep refreshing the page all day, so I wrote this script to watch it for me and make noise when the greyed-out "Registration opening soon" button became active.
 
 ## How it works
 
@@ -22,12 +22,12 @@ The **Start watching** click is required. Browsers don't let a page play sound u
 
 ## How to use it 
 
-1. Open the page you want to watch (e.g. https://kimifromhere.com/en).
-2. Press **F12** (or right-click → *Inspect*) and open the **Console** tab.
-3. Paste the whole contents of `registration-alarm.user.js` and press **Enter**.
+1. Open the page you want to watch
+2. Press **F12** (or right-click → *Inspect*) and open the **Console** tab
+3. Paste the whole contents of `registration-alarm.user.js` and press **Enter**
    - Chrome may ask you to type `allow pasting` first. Type it, press Enter, then paste again.
-4. Click **▶ Start watching** in the panel that appears, then **🔊 Test sound** to check your volume.
-5. Leave the tab open. You can switch to other tabs, but don't close or reload the tab (that removes the script, and you'd have to paste it again).
+4. Click **▶ Start watching** in the panel that appears, then **🔊 Test sound** to check your volume
+5. Leave the tab open. You can switch to other tabs, but don't close or reload the tab (that removes the script, and you'd have to paste it again)
 
 ## Adapting it to other web pages
 
